@@ -72,15 +72,27 @@ namespace Extensions.Utils
          * <param name="item">The object to look for; null finds a null entry.</param>
          * <returns>true if the list holds the object; otherwise, false.</returns>
          */
-        public static bool Has<T>(this IReadOnlyList<T> items, T item) where T : class
+        public static bool Has<T>(this IReadOnlyList<T> items, T item) where T : class => items.ReferenceIndexOf(item) >= 0;
+
+        /**
+         * <summary>
+         * Where in the list this exact object stands, by reference equality as <see cref="Has{T}" /> is. Walks by index,
+         * so nothing is allocated.
+         * </summary>
+         * <typeparam name="T">The type of elements in the list.</typeparam>
+         * <param name="items">The list to search; null holds nothing.</param>
+         * <param name="item">The object to look for; null finds a null entry.</param>
+         * <returns>Its first index, or -1 if the list does not hold it.</returns>
+         */
+        public static int ReferenceIndexOf<T>(this IReadOnlyList<T> items, T item) where T : class
         {
-            if (items == null) return false;
+            if (items == null) return -1;
             for (var i = 0; i < items.Count; i++)
             {
-                if (ReferenceEquals(items[i], item)) return true;
+                if (ReferenceEquals(items[i], item)) return i;
             }
 
-            return false;
+            return -1;
         }
     }
 

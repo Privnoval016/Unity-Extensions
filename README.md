@@ -11,7 +11,7 @@ Unity-SaveSystem, Unity-QuestSystem) build on.
 | `Inspector/` | `[SubclassPicker]`, a type menu for `[SerializeReference]` fields (below) |
 | `Menus/` | `ToolMenus`: where every Privnoval tool puts its menu entries (one Privnoval heading in the Tools, Create and Add Component menus) |
 | `Properties/` | `AssemblyInfo`: the internals the Editor and test assemblies may see |
-| `Modifiers/`, `Rules/`, `Timers/`, `Scheduling/`, `PushdownAutomata/`, `Singleton/`, `EntityComponent/`, `Patterns/`, `Utils/`, `Other/` | Modifiers and mediators, rules, timers, a priority queue, a stack state machine, singletons, an entity/component base, patterns, utilities (among them `CollectionUtil.Has`, whether a list holds this exact object, by reference and allocating nothing, `EaseUtil.Damp` / `DampAngle`, `CommandLineUtil.ValueOf` / `Has` for `-flag value` arguments, and `ObjectUtil.Destroy`, which destroys an object in play or in the Editor alike) |
+| `Modifiers/`, `Rules/`, `Timers/`, `Scheduling/`, `PushdownAutomata/`, `Singleton/`, `EntityComponent/`, `Patterns/`, `Utils/`, `Other/` | Modifiers and mediators, rules, timers, a priority queue, a stack state machine, singletons, an entity/component base, patterns, utilities (among them `CollectionUtil.Has` and `ReferenceIndexOf`, whether and where a list holds this exact object, by reference and allocating nothing, `EaseUtil.Damp` / `DampAngle`, `CommandLineUtil.ValueOf` / `Has` for `-flag value` arguments, and `ObjectUtil.Destroy`, which destroys an object in play or in the Editor alike) |
 
 Assemblies:
 
