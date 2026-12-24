@@ -18,7 +18,8 @@ Assemblies:
 - `Extensions` (auto-referenced);
 - `Extensions.Editor` (editor only: the id tooling, the type picker's drawer, and `AssetQuery`: `All<T>` and `First<T>` find
   a type's assets, in given folders or anywhere, `Named<T>` the one named exactly so, and `EnsureFolder` makes a
-  folder and its missing parents);
+  folder and its missing parents; `AssetHold` keeps assets loaded while a long Editor operation works on them, since
+  Unity unloads what only a method's variables hold);
 - `Extensions.Tests` (EditMode tests, compiled only with tests included).
 
 ## Conditions and facts
